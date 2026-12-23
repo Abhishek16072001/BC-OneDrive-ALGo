@@ -1,0 +1,101 @@
+{
+  "id": "53faab31-757e-424e-8964-570882846a43",
+  "name": "STERIS_Live",
+  "publisher": "Default Publisher",
+  "version": "1.0.0.0",
+  "runtime": "18.0",
+  "target": "Cloud",
+  "application": "29.0.0.0",
+  "platform": "29.0.59471.0",
+  "resourceExposurePolicy": {
+    "allowDebugging": false,
+    "allowDownloadingSource": false,
+    "includeSourceInSymbolFile": false,
+    "applyToDevExtension": false
+  },
+  "dependencies":  [
+    {
+      "id": "db643212-b7fb-4dd4-b5a8-cb44ac714461",
+      "name": "India GST",
+      "version": "28.2.50931.51753", 
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "07729019-da51-4639-a987-3db38ccc62c7",
+      "name": "India Charge Group",
+      "version": "28.2.50931.51111", 
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "d3c551dd-5903-4194-b153-04ced9d29a2c",
+      "name": "India Tax Base",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "eddcf82e-482c-49d1-836b-ad0284f2c5b0",
+      "name": "India TCS",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "050f6146-bffd-40de-942c-d0dd510ec20f",
+      "name": "India Reports",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "eae5779e-7797-4c4c-977e-7516652b7a65",
+      "name": "India TDS",
+      "version": "28.2.50931.52066",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "1150dd8d-51da-485a-bd4a-1ee98d78c21a",
+      "name": "Fixed Asset Depreciation for India",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "f1d9b696-156b-4251-b542-34e549fa80e9",
+      "name": "India Voucher Interface",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "2dc39818-e0f0-42b6-99eb-ba29dc5f4102",
+      "name": "India Gate Entry",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "7106d701-c601-4a5f-97c2-b8b323ae2c18",
+      "name": "QR Generator",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+    {
+      "id": "c1eafb3f-e397-468e-bdb4-ecc5c317ca00",
+      "name": "Tax Engine",
+      "version": "28.2.50931.51111",
+      "publisher": "Microsoft"
+    },
+
+    {
+      "id": "437dbf0e-84ff-417a-965d-ed2bb9650972",
+      "name": "Base Application",
+      "version": "28.2.50931.52241",
+      "publisher": "Microsoft"
+    }
+
+  ],
+  "features": [
+    "NOIMPLICITWITH"
+  ],
+  "idRanges": [
+    {
+      "from": 50000,
+      "to": 50149
+    }
+  ]
+}
